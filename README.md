@@ -1,19 +1,13 @@
 <h1 align="center">Hi 👋, I'm Muhammad Usman</h1>
-<h3 align="center">🚀 Full Stack Developer | Flutter Enthusiast</h3>
 
----
+- 🚀 Full Stack Developer (Flutter + Backend)
+- 🔭 Working on **Flutter, Node.js & Scalable Apps**
+- 🌱 Learning **Clean Architecture & System Design**
+- 💬 Ask me about **Flutter, APIs, Backend**
+- 📫 flutterdevusman@gmail.com
 
-### 👨‍💻 About Me
-- 🔭 Currently working on **Flutter & Full Stack Applications**
-- 🌱 Learning and practicing **Clean Architecture & Scalable Systems**
-- 💡 Passionate about building **high-performance mobile & web apps**
-- 💬 Ask me about **Flutter, Node.js, Firebase, APIs**
-- 📫 Reach me at: **flutterdevusman@gmail.com**
-
----
-
-### 🌐 Connect with Me
-<div align="center">
+### Connect with me:
+<div id="badges">
   <a href="https://github.com/iusman504">
     <img src="https://img.shields.io/badge/Github-000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
@@ -25,62 +19,7 @@
   </a>
 </div>
 
----
+### Languages and Tools:
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,nodejs,express,mongodb,postgres,mysql,firebase,git,github,postman&perline=6)](https://skillicons.dev)
 
-### 🛠️ Tech Stack
-
-#### 📱 Mobile Development
-- Flutter
-- Dart
-
-#### 🌐 Backend Development
-- Node.js
-- Express.js
-
-#### 🗄️ Databases
-- MongoDB
-- PostgreSQL
-- MySQL
-
-#### ☁️ Backend Services
-- Firebase (Auth, Firestore, Storage)
-
-#### ⚙️ Tools & Technologies
-- Git & GitHub
-- REST APIs
-- Postman
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=iusman504&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iusman504&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iusman504&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-### 🚀 What I Do
-- 📱 Build cross-platform apps using **Flutter**
-- 🔗 Develop scalable backends using **Node.js**
-- 🧠 Design clean and maintainable architectures
-- 🔄 Integrate APIs & manage databases efficiently
-
----
-
-### ✨ Goals
-- Become an expert in **System Design**
-- Build **production-level scalable apps**
-- Contribute to **open source**
-
----
-
-⭐️ *Feel free to explore my repositories and connect with me!*
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=iusman504&theme=tokyonight)
