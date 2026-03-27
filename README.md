@@ -21,11 +21,6 @@
 ### Languages and Tools:
 [![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,github,git,postman,&perline=5)](https://skillicons.dev)
 
-<!-- ![Asif Taj's GitHub stats](https://github-readme-stats.vercel.app/api?username=axiftaj&show_icons=true&theme=dark)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=axiftaj&theme=dark) -->
-
-[![Usman's GitHub stats](https://github-readme-stats.vercel.app/api?username=iusman504)](https://github.com/iusman504/github-readme-stats)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=iusman504)
 
