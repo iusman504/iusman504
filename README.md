@@ -7,7 +7,7 @@
   
 ### Connect with me:
 <div id="badges">
-  <a href="https://github.com/Usman-504">
+  <a href="https://github.com/iusman504">
     <img src="https://img.shields.io/badge/Github-blue?style=for-the-badge&logo=Github&logoColor=white" alt="Github Badge"/>
   </a>
    <a href="https://www.linkedin.com/in/muhammad-usman-423082320">
@@ -25,8 +25,8 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=axiftaj&theme=dark) -->
 
-[![Usman's GitHub stats](https://github-readme-stats.vercel.app/api?username=Usman-504)](https://github.com/Usman-504/github-readme-stats)
+[![Usman's GitHub stats](https://github-readme-stats.vercel.app/api?username=iusman504)](https://github.com/iusman504/github-readme-stats)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Usman-504)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=iusman504)
 
 
